@@ -1,0 +1,12 @@
+# MATLAB files
+*.asv
+*.autosave
+slprj/
+mcode/
+
+# Datasets
+data/
+
+# Generated results
+results/
+*.zip
